@@ -1,0 +1,60 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Create Project</title>
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+</head>
+<body>
+
+<div class="form-page">
+
+    <div class="form-card">
+        <a href="{% url 'dashboard' %}" class="back-link">
+            ← Back to Dashboard
+        </a>
+
+        <div class="logo">TaskFlow<span>.</span></div>
+
+        <h1>Create New Project</h1>
+        <p class="form-description">
+            Organize your work and bring your team together.
+        </p>
+
+        {% for message in messages %}
+            <div class="message">{{ message }}</div>
+        {% endfor %}
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <label for="name">Project Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter project name"
+                maxlength="200"
+                required
+            >
+
+            <label for="description">Project Description</label>
+            <textarea
+                id="description"
+                name="description"
+                placeholder="Describe your project..."
+                rows="5"
+            ></textarea>
+
+            <button type="submit" class="primary-btn form-submit">
+                Create Project
+            </button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

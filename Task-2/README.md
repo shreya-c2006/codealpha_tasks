@@ -6,58 +6,60 @@ TaskFlow is a web-based project management application developed using Python an
 
 Technologies Used
 
-Python
-Django
-HTML
-CSS
-JavaScript
-SQLite
-Visual Studio Code
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript
+- SQLite
+- Visual Studio Code
+
 Features
 
-User Registration and Login
-Project Creation and Management
-Team Member Management
-Task Creation and Assignment
-Task Editing and Deletion
-Task Status Tracking
-Priority Management
-Due Date Management
-Search and Filtering
-Task Sorting
-Comments
-Task Activity History
-Recent Activity Dashboard
-Project Progress Tracking
-Overdue and Upcoming Deadline Tracking
-Role-Based Permissions
+1. User Registration and Login
+2. Project Creation and Management
+3. Team Member Management
+4. Task Creation and Assignment
+5. Task Editing and Deletion
+6. Task Status Tracking
+7. Priority Management
+8. Due Date Management
+9. Search and Filtering
+10. Task Sorting
+11. Comments
+12. Task Activity History
+13. Recent Activity Dashboard
+14. Project Progress Tracking
+15. Overdue and Upcoming Deadline Tracking
+16. Role-Based Permissions
+
 Installation and Setup
 
-Clone or download the project.
+1. Clone or download the project.
 
-Open the project folder in VS Code.
+2. Open the project folder in VS Code.
 
-Create a virtual environment:
+3. Create a virtual environment:
+   
+   "python -m venv venv"
 
-"python -m venv venv"
+4. Activate the environment:
+   
+   "venv\Scripts\activate"
 
-Activate the environment:
+5. Install dependencies:
+   
+   "pip install -r requirements.txt"
 
-"venv\Scripts\activate"
+6. Apply database migrations:
+   
+   "python manage.py migrate"
 
-Install dependencies:
+7. Start the development server:
+   
+   "python manage.py runserver"
 
-"pip install -r requirements.txt"
-
-Apply database migrations:
-
-"python manage.py migrate"
-
-Start the development server:
-
-"python manage.py runserver"
-
-Open "http://127.0.0.1:8000/" in your browser.
+8. Open "http://127.0.0.1:8000/" in your browser.
 
 Database
 
